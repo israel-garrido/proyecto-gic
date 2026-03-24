@@ -1,0 +1,5 @@
+=== REPORTE DE GESTIÓN DE CLIENTES ===
+Total de Clientes: 11
+Clientes Regulares: 5
+Clientes Premium: 3
+Clientes Corporativos: 3

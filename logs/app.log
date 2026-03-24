@@ -1,0 +1,375 @@
+2026-01-19 16:12:10,838 - INFO - Inicio de sesión en el sistema GIC
+2026-01-19 16:12:17,107 - INFO - Cierre de sesión
+2026-01-19 16:12:31,911 - INFO - Inicio de sesión en el sistema GIC
+2026-01-19 20:20:56,801 - ERROR - Error crítico: name 'solicitar_datos_basicos' is not defined
+2026-01-19 20:23:25,785 - INFO - Inicio de sesión en el sistema GIC
+2026-01-20 00:27:17,967 - ERROR - Error crítico: El email '1' no tiene un formato válido.
+2026-01-20 00:27:27,544 - INFO - Cierre de sesión
+2026-01-26 12:09:05,810 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 12:10:04,717 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 12:25:55,203 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 12:26:06,522 - ERROR - Error crítico: El email '' no tiene un formato válido.
+2026-01-26 12:28:50,354 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 13:21:33,444 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 13:21:37,161 - INFO - Cierre de sesión
+2026-01-26 13:21:40,859 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 13:22:02,337 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 13:22:11,545 - INFO - Cierre de sesión
+2026-01-26 13:29:08,812 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 18:00:02,040 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 18:01:39,097 - INFO - Cierre de sesión
+2026-01-26 18:01:45,145 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 18:01:58,189 - ERROR - Error crítico: El email '5' no tiene un formato válido.
+2026-01-26 18:01:58,805 - INFO - Cierre de sesión
+2026-01-26 19:17:41,957 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 19:26:53,827 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 19:29:56,170 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 19:30:18,387 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 19:52:15,152 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 19:52:18,152 - INFO - Cierre de sesión
+2026-01-26 19:52:22,314 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 20:43:50,386 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 20:44:05,325 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 20:44:11,402 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 20:44:20,020 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 20:44:26,464 - ERROR - Error crítico: cannot access local variable 'nuevo_cliente' where it is not associated with a value
+2026-01-26 20:44:46,019 - ERROR - Error crítico: cannot access local variable 'nuevo_cliente' where it is not associated with a value
+2026-01-26 20:46:18,612 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 20:46:25,641 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 20:46:28,843 - ERROR - Error crítico: El campo 'RUT' no puede estar vacío.
+2026-01-26 20:46:31,283 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 20:46:39,636 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 20:46:53,986 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 20:46:59,071 - ERROR - Error crítico: cannot access local variable 'nuevo_cliente' where it is not associated with a value
+2026-01-26 20:47:16,059 - ERROR - Error crítico: cannot access local variable 'nuevo_cliente' where it is not associated with a value
+2026-01-26 20:48:19,029 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 20:48:24,209 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 20:48:29,431 - ERROR - Error crítico: cannot access local variable 'nuevo_cliente' where it is not associated with a value
+2026-01-26 20:59:42,887 - ERROR - Error crítico: cannot access local variable 'nuevo_cliente' where it is not associated with a value
+2026-01-26 21:03:23,213 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 22:31:51,925 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 22:33:53,447 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 22:34:06,332 - ERROR - Error crítico: El email '55' no tiene un formato válido.
+2026-01-26 22:35:28,282 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 22:35:34,468 - ERROR - Error crítico: El email '1' no tiene un formato válido.
+2026-01-26 22:36:15,848 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 22:39:08,984 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 22:42:53,875 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 22:43:20,488 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'dni'
+2026-01-26 22:47:06,970 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 22:47:24,965 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'dni'
+2026-01-26 22:47:42,119 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 22:47:52,341 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'dni'
+2026-01-26 22:48:28,653 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 22:48:40,973 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'dni'
+2026-01-26 22:51:13,144 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 22:51:26,821 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'dni'
+2026-01-26 23:23:32,377 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 23:23:35,405 - ERROR - Error crítico: 'GestorClientes' object has no attribute 'obtener_siguiente_id'
+2026-01-26 23:23:40,453 - ERROR - Error crítico: 'GestorClientes' object has no attribute 'obtener_siguiente_id'
+2026-01-26 23:23:45,193 - ERROR - Error crítico: 'GestorClientes' object has no attribute 'obtener_siguiente_id'
+2026-01-26 23:23:49,985 - ERROR - Error crítico: 'GestorClientes' object has no attribute 'obtener_siguiente_id'
+2026-01-26 23:25:02,671 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 23:25:04,730 - ERROR - Error crítico: 'GestorClientes' object has no attribute 'obtener_siguiente_id'
+2026-01-26 23:25:28,358 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 23:25:31,309 - ERROR - Error crítico: 'GestorClientes' object has no attribute 'obtener_siguiente_id'
+2026-01-26 23:25:34,629 - ERROR - Error crítico: 'GestorClientes' object has no attribute 'obtener_siguiente_id'
+2026-01-26 23:25:41,909 - ERROR - Error crítico: 'GestorClientes' object has no attribute 'obtener_siguiente_id'
+2026-01-26 23:45:08,301 - ERROR - Error crítico: 'GestorClientes' object has no attribute 'obtener_siguiente_id'
+2026-01-26 23:45:33,432 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 23:46:05,417 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 23:46:21,609 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'dni'
+2026-01-26 23:46:34,466 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-26 23:46:42,353 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-26 23:46:56,373 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-26 23:48:45,949 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 23:49:04,750 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'dni'
+2026-01-26 23:49:11,269 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-26 23:49:13,094 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-26 23:49:13,829 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-26 23:49:14,253 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-26 23:49:15,117 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-26 23:49:15,549 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-26 23:49:16,021 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-26 23:49:16,477 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-26 23:49:16,949 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-26 23:49:17,417 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-26 23:49:17,917 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-26 23:49:18,421 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-26 23:49:21,985 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-26 23:49:30,042 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-26 23:49:35,625 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'dni'
+2026-01-26 23:49:40,033 - INFO - Cierre de sesión
+2026-01-26 23:49:47,022 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 23:51:42,921 - ERROR - Error crítico: ClienteCorporativo.__init__() missing 1 required positional argument: 'sucursal'
+2026-01-26 23:52:04,685 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'dni'
+2026-01-26 23:55:16,268 - INFO - Inicio de sesión en el sistema GIC
+2026-01-26 23:55:25,837 - ERROR - Error crítico: El email '11' no tiene un formato válido.
+2026-01-26 23:55:36,737 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'dni'
+2026-01-26 23:55:57,153 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-26 23:59:33,215 - INFO - Inicio de sesión en el sistema GIC
+2026-01-27 00:00:50,577 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'dni'
+2026-01-27 00:00:55,195 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-27 00:03:06,153 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-27 08:37:42,969 - INFO - Inicio de sesión en el sistema GIC
+2026-01-27 08:38:19,286 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'dni'
+2026-01-27 08:39:54,374 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-27 08:40:02,190 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-27 08:40:11,550 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'dni'
+2026-01-27 08:40:13,934 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'dni'
+2026-01-27 08:42:32,390 - INFO - Inicio de sesión en el sistema GIC
+2026-01-27 08:43:30,046 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'dni'
+2026-01-27 08:43:49,230 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-27 08:44:24,254 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-27 08:44:27,699 - INFO - Inicio de sesión en el sistema GIC
+2026-01-27 08:44:48,038 - ERROR - Error crítico: El campo 'Teléfono' no puede estar vacío.
+2026-01-27 08:45:22,886 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'dni'
+2026-01-27 08:45:28,254 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-27 08:45:33,854 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-27 08:45:56,998 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-27 12:11:23,895 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-27 12:11:29,423 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'id_cliente'
+2026-01-27 12:12:15,391 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'dni'
+2026-01-27 12:12:17,623 - INFO - Cierre de sesión
+2026-01-27 12:12:19,879 - INFO - Inicio de sesión en el sistema GIC
+2026-01-27 12:12:51,535 - ERROR - Error crítico: 'ClienteRegular' object has no attribute 'get_categoria'
+2026-01-27 12:14:19,767 - INFO - Cierre de sesión
+2026-01-27 12:14:21,296 - INFO - Inicio de sesión en el sistema GIC
+2026-01-27 12:15:00,567 - INFO - Cliente Regular agregado: 131 - 1321 1231
+2026-01-27 12:16:01,999 - ERROR - Error crítico: El email '22@22,com' no tiene un formato válido.
+2026-01-27 12:16:25,655 - INFO - Cliente Premium agregado: 123 - 123 123
+2026-01-27 12:16:53,967 - ERROR - Error crítico: ClienteCorporativo.__init__() missing 1 required positional argument: 'sucursal'
+2026-01-27 12:20:20,432 - ERROR - Error crítico: El email '123' no tiene un formato válido.
+2026-01-27 12:20:25,376 - INFO - Cierre de sesión
+2026-01-27 12:20:26,475 - INFO - Inicio de sesión en el sistema GIC
+2026-01-27 12:20:48,936 - ERROR - Error crítico: ClienteCorporativo.__init__() missing 1 required positional argument: 'sucursal'
+2026-01-27 12:22:28,863 - INFO - Inicio de sesión en el sistema GIC
+2026-01-27 12:23:00,024 - INFO - Cliente Corporativo agregado: 123123 - 12213 123123
+2026-01-27 12:23:00,049 - ERROR - Error crítico: 'ClienteCorporativo' object has no attribute '_ClienteCorporativo__id_cliente'
+2026-01-27 12:24:13,688 - INFO - Cierre de sesión
+2026-01-27 12:24:15,920 - INFO - Inicio de sesión en el sistema GIC
+2026-01-27 12:24:30,216 - INFO - Cliente Corporativo agregado: 32423 - 2342 324234
+2026-01-27 12:24:30,242 - ERROR - Error crítico: 'ClienteCorporativo' object has no attribute 'super'
+2026-01-27 12:33:51,942 - INFO - Inicio de sesión en el sistema GIC
+2026-01-27 12:34:06,912 - INFO - Cliente Corporativo agregado: qwe - qwe qwe
+2026-01-27 12:35:30,657 - INFO - Cliente Regular agregado: 123 - 123 213
+2026-01-27 12:35:30,684 - ERROR - Error crítico: 'bool' object is not callable
+2026-01-27 12:35:36,303 - ERROR - Error crítico: 'bool' object is not callable
+2026-01-27 12:35:37,827 - ERROR - Error crítico: 'bool' object is not callable
+2026-01-27 12:35:38,692 - ERROR - Error crítico: 'bool' object is not callable
+2026-01-27 12:35:39,315 - ERROR - Error crítico: 'bool' object is not callable
+2026-01-27 12:35:40,193 - ERROR - Error crítico: 'bool' object is not callable
+2026-01-27 12:36:31,193 - INFO - Cierre de sesión
+2026-01-27 12:36:33,136 - INFO - Inicio de sesión en el sistema GIC
+2026-01-27 12:36:45,593 - INFO - Cliente Regular agregado: 132 - 123 123
+2026-01-27 12:37:50,185 - INFO - Cliente Premium agregado: 123 - 123 123
+2026-01-27 12:38:00,121 - ERROR - Error crítico: El email '123@123' no tiene un formato válido.
+2026-01-27 12:38:11,769 - ERROR - Error crítico: El email '123@123.cop,' no tiene un formato válido.
+2026-01-27 12:38:34,713 - INFO - Cliente Regular agregado: 123 - 123 123
+2026-01-27 12:38:51,025 - INFO - Cliente Corporativo agregado: 123 - 123 123
+2026-01-27 12:45:06,394 - INFO - Cierre de sesión
+2026-01-27 12:45:08,078 - INFO - Inicio de sesión en el sistema GIC
+2026-01-27 12:45:20,658 - INFO - Cliente Regular agregado: 123 - 123 123
+2026-01-27 19:04:35,108 - INFO - Inicio de sesión en el sistema GIC
+2026-01-27 19:08:00,026 - INFO - Cliente Regular agregado: 213 - 123 123
+2026-01-27 19:08:25,150 - INFO - Cliente Premium agregado: 213 - 123 123
+2026-01-27 19:08:40,794 - INFO - Cliente Corporativo agregado: 123 - 213 123
+2026-01-27 19:10:04,079 - ERROR - Error crítico: 'GestorClientes' object has no attribute '_GestorClientes__clientes'
+2026-01-27 19:10:09,975 - ERROR - Error crítico: 'GestorClientes' object has no attribute '_GestorClientes__clientes'
+2026-01-27 19:35:06,336 - INFO - Inicio de sesión en el sistema GIC
+2026-01-27 19:35:19,454 - INFO - Cliente Regular agregado: 213 - 213 213
+2026-01-27 19:41:32,823 - ERROR - Error crítico: No se puede eliminar. RUT 213 no encontrado.
+2026-01-27 19:51:37,151 - INFO - Cierre de sesión
+2026-01-27 19:54:49,717 - INFO - Inicio de sesión en el sistema GIC
+2026-01-27 19:55:17,307 - INFO - Cliente Regular agregado: 123 - 123 123
+2026-01-27 19:57:40,231 - ERROR - Error crítico: No se puede eliminar. RUT 123 no encontrado.
+2026-01-27 19:57:48,584 - ERROR - Error crítico: cannot access local variable 'opcion' where it is not associated with a value
+2026-01-27 19:58:00,100 - ERROR - Error crítico: cannot access local variable 'opcion' where it is not associated with a value
+2026-01-27 19:59:24,365 - INFO - Inicio de sesión en el sistema GIC
+2026-01-27 20:04:27,539 - INFO - Cliente Regular agregado: 123 - 123 123
+2026-01-27 20:04:49,495 - ERROR - Error crítico: No se puede eliminar. RUT 123 no encontrado.
+2026-01-27 20:05:12,923 - INFO - Cliente desactivado: 123
+2026-01-27 20:05:57,839 - INFO - Cliente desactivado: 123
+2026-01-27 20:06:21,427 - INFO - Cliente Regular agregado: 123 - 123 123
+2026-01-27 20:26:33,808 - INFO - Inicio de sesión en el sistema GIC
+2026-01-27 20:28:44,564 - INFO - Inicio de sesión en el sistema GIC
+2026-01-28 13:07:20,217 - INFO - Inicio de sesión en el sistema GIC
+2026-01-28 13:07:51,735 - INFO - Cliente Regular agregado: 123 - 123 123
+2026-01-28 13:08:11,351 - ERROR - Error crítico: El cliente con rut 123 ya existe.
+2026-01-28 13:09:11,783 - INFO - Cliente Premium agregado: 1234 - 1234 1234
+2026-01-28 13:09:35,527 - INFO - Cliente Corporativo agregado: 12345 - 12345 12345
+2026-01-28 13:10:42,630 - INFO - Cliente Regular agregado: 123456 - 123456 123456
+2026-01-28 13:11:12,039 - ERROR - Error crítico: No se puede eliminar. RUT 123456 no encontrado.
+2026-01-28 13:11:29,311 - INFO - Cliente desactivado: 123456
+2026-01-28 13:11:38,673 - INFO - Reporte generado en reportes/resumen.txt
+2026-01-28 13:11:52,601 - INFO - Datos exportados correctamente a datos/clientes.csv
+2026-01-28 13:13:34,343 - INFO - Cierre de sesión
+2026-01-29 13:15:42,389 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 13:15:56,298 - INFO - Cierre de sesión
+2026-01-29 13:16:12,117 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 13:18:58,650 - INFO - Cierre de sesión
+2026-01-29 13:19:00,662 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 13:19:00,663 - INFO - Se cargaron 4 clientes desde el CSV.
+2026-01-29 13:19:00,663 - INFO - Carga de base de datos completada.
+2026-01-29 13:19:36,745 - ERROR - Error crítico: El cliente con rut 123 ya existe.
+2026-01-29 13:19:57,042 - ERROR - Error crítico: El email '123' no tiene un formato válido.
+2026-01-29 13:20:12,466 - INFO - Cliente Regular agregado: 987 - 987 987
+2026-01-29 13:20:26,531 - INFO - Datos exportados correctamente a c:\Users\Israel\Curso\workspaceCurso\proyecto_gic\datos\clientes.csv
+2026-01-29 13:20:35,202 - INFO - Reporte generado en c:\Users\Israel\Curso\workspaceCurso\proyecto_gic\reportes\reporte.txt
+2026-01-29 13:20:44,506 - INFO - Cierre de sesión
+2026-01-29 13:20:51,694 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 13:20:51,695 - INFO - Se cargaron 5 clientes desde el CSV.
+2026-01-29 13:20:51,695 - INFO - Carga de base de datos completada.
+2026-01-29 13:21:23,802 - INFO - Cierre de sesión
+2026-01-29 13:44:13,389 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 13:44:13,389 - INFO - Se cargaron 5 clientes desde el CSV.
+2026-01-29 13:44:13,389 - INFO - Carga de base de datos completada.
+2026-01-29 13:44:17,844 - INFO - Datos exportados correctamente a c:\Users\Israel\Curso\workspaceCurso\proyecto_gic\datos\clientes.csv
+2026-01-29 13:44:25,420 - INFO - Reporte generado en c:\Users\Israel\Curso\workspaceCurso\proyecto_gic\reportes\reporte.txt
+2026-01-29 13:44:50,044 - INFO - Reporte generado en c:\Users\Israel\Curso\workspaceCurso\proyecto_gic\reportes\reporte.txt
+2026-01-29 13:45:27,877 - INFO - Reporte generado en c:\Users\Israel\Curso\workspaceCurso\proyecto_gic\reportes\reporte.txt
+2026-01-29 13:52:03,605 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 13:52:03,605 - INFO - Se cargaron 5 clientes desde el CSV.
+2026-01-29 13:59:22,251 - INFO - Cliente Regular agregado: 111 - 111 111
+2026-01-29 16:47:22,192 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 16:47:22,192 - INFO - Se cargaron 5 clientes desde el CSV.
+2026-01-29 16:48:41,731 - INFO - Cliente Premium agregado: 87654321 - K A
+2026-01-29 16:49:54,244 - INFO - Datos exportados correctamente a c:\Users\Israel\Curso\workspaceCurso\proyecto_gic\datos\clientes.csv
+2026-01-29 16:50:22,070 - INFO - Cliente desactivado: 87654321
+2026-01-29 16:50:39,852 - INFO - Datos exportados correctamente a c:\Users\Israel\Curso\workspaceCurso\proyecto_gic\datos\clientes.csv
+2026-01-29 16:51:19,479 - INFO - Cierre de sesión
+2026-01-29 16:51:21,726 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 16:51:21,726 - ERROR - Error crítico al importar CSV: 
+2026-01-29 16:51:47,003 - INFO - Cierre de sesión
+2026-01-29 16:51:48,085 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 16:51:48,087 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 16:52:39,999 - INFO - Cierre de sesión
+2026-01-29 18:20:14,714 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 18:20:14,714 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 18:20:39,949 - ERROR - Error crítico: cannot access local variable 'rut' where it is not associated with a value
+2026-01-29 18:20:51,464 - ERROR - Error crítico: cannot access local variable 'rut' where it is not associated with a value
+2026-01-29 18:21:07,467 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 18:21:07,467 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 18:21:11,936 - ERROR - Error crítico: cannot access local variable 'rut' where it is not associated with a value
+2026-01-29 18:21:18,640 - ERROR - Error crítico: cannot access local variable 'rut' where it is not associated with a value
+2026-01-29 18:22:49,360 - ERROR - Error crítico: cannot access local variable 'rut' where it is not associated with a value
+2026-01-29 18:22:53,197 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 18:22:53,198 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 18:24:23,853 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 18:24:23,854 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 18:24:42,840 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 18:24:42,840 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 18:25:54,103 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 18:25:54,104 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 18:27:25,034 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 18:27:25,034 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 18:28:01,058 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 18:28:01,058 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 18:51:51,108 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 18:51:51,108 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 18:52:34,578 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 18:52:34,579 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 18:55:29,709 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 18:55:29,710 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 18:55:42,931 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 18:55:42,931 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 18:56:16,424 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 18:56:16,425 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 18:57:30,484 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 18:57:30,485 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 18:59:10,061 - INFO - Cliente Regular agregado: 1 - 1 1
+2026-01-29 19:02:36,894 - INFO - Cliente Regular agregado: BREAK_POINT - BREAK_POINT BREAK_POINT
+2026-01-29 19:03:12,893 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 19:03:12,894 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 19:03:52,890 - INFO - Cliente Regular agregado: 1 - 1 1
+2026-01-29 19:37:34,147 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 19:37:34,160 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 19:38:58,570 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 19:38:58,570 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 19:39:11,649 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 19:39:11,649 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 19:41:03,651 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 19:41:03,651 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 19:42:18,089 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 19:42:18,089 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 19:42:48,961 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 19:42:48,962 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 19:44:32,297 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 19:44:32,297 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 19:45:37,544 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 19:45:37,545 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 19:46:22,925 - INFO - Cliente Regular agregado: 1 - NOMBRE APELLIDO
+2026-01-29 19:47:28,709 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 19:47:28,709 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 19:50:00,044 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 19:50:00,044 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 19:51:57,798 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 19:51:57,798 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 19:52:28,788 - INFO - Cliente Regular agregado: 1 - NOMBRE APELLIDO
+2026-01-29 19:57:27,214 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 19:57:27,214 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 19:58:04,634 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 19:58:04,635 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 19:58:30,526 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 19:58:30,527 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 19:58:41,209 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 19:58:41,210 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 19:59:25,820 - INFO - Cliente Regular agregado: 1 - NOMBRE APELLIDO
+2026-01-29 20:00:22,532 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 20:00:22,533 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 20:00:48,412 - INFO - Cliente Regular agregado: 1 - NOMBRE APELLIDO
+2026-01-29 20:03:37,563 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 20:03:37,564 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 20:09:55,065 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 20:09:55,065 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 20:11:04,979 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 20:11:04,980 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 20:11:18,978 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 20:11:18,978 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 20:15:34,149 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 20:15:34,150 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 20:16:18,176 - INFO - Cliente Regular agregado: 1233 - NOMBRE APELLIDO
+2026-01-29 20:17:00,580 - INFO - Cliente Premium agregado: 321 - NOMBRE2 APELLIDO2
+2026-01-29 20:17:28,808 - ERROR - Error crítico: '<' not supported between instances of 'str' and 'int'
+2026-01-29 20:23:36,915 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 20:23:36,916 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 20:24:41,473 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 20:24:41,474 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 20:24:47,106 - ERROR - Error crítico: cannot access local variable 'nuevo_cliente' where it is not associated with a value
+2026-01-29 20:26:38,615 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 20:26:38,615 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 20:27:03,980 - ERROR - Error crítico: cannot access local variable 'nuevo_cliente' where it is not associated with a value
+2026-01-29 21:08:03,288 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 21:08:03,290 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 21:08:25,532 - ERROR - Error crítico: '<' not supported between instances of 'str' and 'int'
+2026-01-29 21:09:45,391 - ERROR - Error crítico: '<' not supported between instances of 'str' and 'int'
+2026-01-29 21:10:30,735 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 21:10:30,735 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 21:12:33,320 - ERROR - Error crítico: '<' not supported between instances of 'str' and 'int'
+2026-01-29 21:12:36,360 - INFO - Cierre de sesión
+2026-01-29 21:12:37,313 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 21:12:37,314 - INFO - Se cargaron 6 clientes desde el CSV.
+2026-01-29 21:14:45,752 - INFO - Cliente Corporativo agregado: 1 - JUAN DE DIOS
+2026-01-29 21:14:58,245 - INFO - Datos exportados correctamente a c:\Users\Israel\Curso\workspaceCurso\proyecto_gic\datos\clientes.csv
+2026-01-29 21:15:04,548 - INFO - Reporte generado en c:\Users\Israel\Curso\workspaceCurso\proyecto_gic\reportes\reporte.txt
+2026-01-29 21:25:05,371 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 21:25:05,383 - INFO - Se cargaron 7 clientes desde el CSV.
+2026-01-29 21:25:36,011 - INFO - Cliente Regular agregado: 71342808 - JOSE GARRIDO
+2026-01-29 21:26:14,191 - INFO - Cliente Corporativo agregado: 13871248-6 - ISRAEL GARRIDO
+2026-01-29 21:27:46,443 - INFO - Cliente Premium agregado: 213 - 1 1
+2026-01-29 21:30:19,699 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 21:30:19,700 - INFO - Se cargaron 7 clientes desde el CSV.
+2026-01-29 21:31:05,278 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 21:31:05,278 - INFO - Se cargaron 7 clientes desde el CSV.
+2026-01-29 21:31:41,859 - INFO - Cliente Regular agregado: 13871248-6 - IS RA
+2026-01-29 21:31:56,720 - INFO - Datos exportados correctamente a c:\Users\Israel\Curso\workspaceCurso\proyecto_gic\datos\clientes.csv
+2026-01-29 21:31:59,485 - INFO - Reporte generado en c:\Users\Israel\Curso\workspaceCurso\proyecto_gic\reportes\reporte.txt
+2026-01-29 21:32:01,599 - INFO - Cierre de sesión
+2026-01-29 21:33:06,552 - INFO - Inicio de sesión en el sistema GIC
+2026-01-29 21:33:06,562 - INFO - Se cargaron 8 clientes desde el CSV.
+2026-01-29 21:33:54,091 - INFO - Cliente Regular agregado: 777777777 - YO EL
+2026-01-29 21:34:46,395 - INFO - Cliente Premium agregado: 136327690 - PAM ELA
+2026-01-29 21:35:32,407 - INFO - Cliente Corporativo agregado: 24.869.299-5 - MAR TIN
+2026-01-29 21:36:32,215 - INFO - Cliente desactivado: 123
+2026-01-29 21:36:36,856 - INFO - Datos exportados correctamente a c:\Users\Israel\Curso\workspaceCurso\proyecto_gic\datos\clientes.csv
+2026-01-29 21:36:40,727 - INFO - Reporte generado en c:\Users\Israel\Curso\workspaceCurso\proyecto_gic\reportes\reporte.txt

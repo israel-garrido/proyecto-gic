@@ -1,0 +1,12 @@
+id_cliente,rut,nombre,apellido,email,telefono,direccion,categoria,estado,extra
+1,123,123,123,email@email.com,123,123,Regular,False,N/A
+2,1234,1234,1234,email@email.com,1234,1234,Premium,True,0
+3,12345,12345,12345,email@email.com,12345,12345,Corporativo,True,ant
+4,123456,123456,123456,email@email.com,123456,123456,Regular,False,N/A
+5,987,987,987,123@132.com,123@132.com,123@132.com,Regular,True,N/A
+6,87654321,K,A,email@email.com,987987,mi casa,Premium,False,0
+7,1,JUAN,DE DIOS,juan@cielo.com,987654321,SU CASA 123,Corporativo,True,QWE
+8,13871248-6,IS,RA,el@garrido.alv,987654321,MI CASA,Regular,True,N/A
+9,777777777,YO,EL,email@email.com,987654321,DIRECCION,Regular,True,N/A
+10,136327690,PAM,ELA,araya@email.com,987654321,LA DIRECCIÓN,Premium,True,0
+11,24.869.299-5,MAR,TIN,garrido@email.com,987654321,DIRECCION,Corporativo,True,ANTOFAGASTA
